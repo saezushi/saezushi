@@ -1,5 +1,5 @@
 <div align="center">
-    <img width="250" src="https://github.com/user-attachments/assets/72cfb4a1-824e-4ae5-89a7-c4bbbafae603" />
+    <img width="250" src="https://github.com/user-attachments/assets/bf90ca3e-9e42-4b03-a685-8514ffecebd6" />
 
  
 ```text
@@ -13,17 +13,17 @@
 </p>
 
 <p align="center">
-  𝖫𝗂𝗇𝗄𝗌:𝗉 !
+  𝖫𝗂𝗇𝗄𝗌 !
 </p>
 
 <p align="center">
-  💤
+  🧣
   ⊹
   <a href="https://pronouns.cc/@kaeple">Prns</a> ·
   <a href="https://kaemple.atabook.org/">Ata</a> ·
   <a href="https://kuniksae.straw.page/">Straw</a>
   ⊹ 
-  ☁️
+  🔔
 
 </p>
 
