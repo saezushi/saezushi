@@ -3,7 +3,7 @@
 
  
 ```text
- . ݁₊ " Why you let those words come out of your mouth? If you don't mean it . " ༄˖°
+ . ݁₊ " I wasn't made for you, and you weren't made for me. Though it seemed so easy . . . " ༄˖°
 ```
 
 </div>
