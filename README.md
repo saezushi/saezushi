@@ -1,5 +1,5 @@
 <div align="center">
-    <img width="250" src="https://github.com/user-attachments/assets/bf90ca3e-9e42-4b03-a685-8514ffecebd6" />
+     <img width="1199" height="355" alt="image" src="https://github.com/user-attachments/assets/7841ad16-153a-41c3-8b04-eb0df8e144c6" />
 
  
 ```text
@@ -17,13 +17,13 @@
 </p>
 
 <p align="center">
-  🧣
+  ಄
   ⊹
   <a href="https://pronouns.cc/@kaeple">Prns</a> ·
   <a href="https://kaemple.atabook.org/">Ata</a> ·
   <a href="https://kuniksae.straw.page/">Straw</a>
   ⊹ 
-  🔔
+  
 
 </p>
 
@@ -33,7 +33,7 @@
   <summary>
       <span style="color=#888888;">𝗆𝖾𝗇𝗍𝗂𝗈𝗇𝗌</span>
   </summary>
-pt's Wanderer in <a href="https://github.com/pt-fashion">@pt-fashion</a>, <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a>, <a href="https://github.com/pt-everypony">@pt-everypony</a> & <a href="https://github.com/Knox-Event">@Knox-Event</a>! :PP
+pt's Wanderer in <a href="https://github.com/pt-fashion">@pt-fashion</a>, <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a>, <a href="https://github.com/pt-everypony">@pt-everypony</a> & <a href="https://github.com/Knox-Event">@Knox-Event</a>! 
 
 </details>
 
