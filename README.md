@@ -19,7 +19,7 @@
 <p align="center">
   ಄
   ⊹
-  <a href="https://pronouns.cc/@kaeple">Prns</a> ·
+  <a href="https://pronouns.cc/@knizush">Prns</a> ·
   <a href="https://kaemple.atabook.org/">Ata</a> ·
   <a href="https://kuniksae.straw.page/">Straw</a>
   ⊹ 
