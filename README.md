@@ -33,7 +33,8 @@
   <summary>
       <span style="color=#888888;">𝗆𝖾𝗇𝗍𝗂𝗈𝗇𝗌</span>
   </summary>
-pt's Wanderer in <a href="https://github.com/pt-fashion">@pt-fashion</a>, <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a>, <a href="https://github.com/pt-everypony">@pt-everypony</a>, <a href="https://github.com/Knox-Event">@Knox-Event</a> & <a href="https://github.com/PT-OF-CHRISTMAS">@PT-OF-CHRISTMAS(Naughty list)</a> 
+pt's Wanderer in <a href="https://github.com/pt-fashion">@pt-fashion</a>, <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a>, <a href="https://github.com/pt-everypony">@pt-everypony</a>, <a href="https://github.com/Knox-Event">@Knox-Event</a>, 
+       <a href="https://github.com/PT-OF-CHRISTMAS">@PT-OF-CHRISTMAS(Naughty list)</a> & <a href="https://github.com/PT-LIMINAL-TITLES">PT-LIMINAL-TITLES</a>
 
 </details>
 
