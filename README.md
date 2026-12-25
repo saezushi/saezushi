@@ -9,10 +9,6 @@
 </div>
 
 <p align="center">
-  <a href="https://colormytree.me/2026/01KBPW331VDC0V232FYSXAKKVY"> Sign🎄 ! </a>
-</p>
-
-<p align="center">
   𝖫𝗂𝗇𝗄𝗌 !
 </p>
 
